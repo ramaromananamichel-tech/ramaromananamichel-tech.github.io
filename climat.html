@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bulletin climatologique – Octobre 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-climat">
+  <header class="entete">
+    <div class="shell entete-in">
+      <a class="marque" href="index.html"><span class="logo" aria-hidden="true">MR</span>Michel Ramaromanana</a>
+      <button type="button" class="theme-btn" id="theme-btn">Thème</button>
+    </div>
+  </header>
+  <div class="climat-entete">
+    <div class="shell">
+      <a class="btn-plein" href="index.html">← Retour au portfolio</a>
+      <h1 id="titre">Bulletin climatologique – chargement…</h1>
+      <p id="meta"></p>
+    </div>
+  </div>
+  <main>
+    <section id="indicateurs" class="cards"></section>
+    <section>
+      <h2>Courbes et graphiques</h2>
+      <div class="grille-graphes" id="graphes-climat">
+        <div class="large" id="gc-temp"></div>
+        <div class="large" id="gc-pluie"></div>
+        <div id="gc-vent"></div>
+        <div id="gc-ecart"></div>
+        <div id="gc-decades"></div>
+        <div id="gc-rose"></div>
+      </div>
+    </section>
+    <section>
+      <h2>Cartographie de la zone</h2>
+      <div id="gc-carte"></div>
+      <p class="alerte" id="carte-info" hidden></p>
+    </section>
+    <section>
+      <h2>Évolution décadaire</h2>
+      <div class="table-wrap"><table id="table-decades"></table></div>
+    </section>
+    <section>
+      <h2>Évolution journalière</h2>
+      <div class="table-wrap"><table id="table-jour"></table></div>
+    </section>
+    <p id="erreur" class="erreur" hidden></p>
+  </main>
+  <script src="js/climat.js"></script>
+</body>
+</html>

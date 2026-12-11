@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio de Michel Ramaromanana, Master 2 Météorologie et Hydrologie (ESPA) : climatologie appliquée à Madagascar, ERA5, CMIP6 et cartographie web.">
+  <title>Michel Ramaromanana — Étudiant en M2 Météorologie | Madagascar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add("js");try{document.documentElement.dataset.theme=localStorage.getItem("theme")||"peche"}catch(e){}</script>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s7-6 7-12a7 7 0 0 0-14 0c0 6 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></symbol>
+  </svg>
+
+  <header class="entete">
+    <div class="shell entete-in">
+      <a class="marque" href="#top"><span class="logo" aria-hidden="true">MR</span><span class="identite">Michel Ramaromanana<small>Étudiant en M2 Météorologie</small></span></a>
+      <nav id="menu" aria-label="Navigation principale">
+        <a href="#projects" data-section="projects">Projets</a>
+        <a href="#skills" data-section="skills">Compétences</a>
+        <a href="#journey" data-section="journey">Parcours</a>
+        <a href="#contact" data-section="contact">Contact</a>
+      </nav>
+      <button type="button" class="theme-btn" id="theme-btn">Thème</button>
+      <button type="button" class="burger" id="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. ACCROCHE -->
+    <section id="top" class="hero">
+      <div class="shell hero-grille">
+        <div class="hero-texte">
+          <p class="hero-role">Étudiant en M2 Météorologie et Hydrologie, ESPA</p>
+          <h1>Michel Fenosoa R.</h1>
+          <p class="nom-complet">RAMAROMANANA Fenosoa Niry Lanto Michel</p>
+          <p class="">_</p>
+          <p class="lead">Je transforme réanalyses et projections climatiques en indicateurs concrets pour l'agriculture, l'élevage et la gestion de l'eau à Madagascar.</p>
+          <p class="sous">_</p>
+          <div class="actions">
+            <a class="btn-plein" id="btn-climat" href="climat.html">Climat d'Octobre 2026 – Bongolava</a>
+            <a class="btn-contour" id="btn-cv" href="assets/CV_Ramaromanana_Fenosoa_Niry_Lanto_Michel.pdf" download>Télécharger mon CV</a>
+          </div>
+          <ul class="reseaux">
+            <li><a href="mailto:ramaromananamichel@gmail.com" aria-label="Email"><svg class="ico"><use href="#i-mail"/></svg></a></li>
+            <li><a href="https://www.linkedin.com/in/michel-ramaromanana-23b288340" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="ico"><use href="#i-linkedin"/></svg></a></li>
+            <li><a href="https://github.com/ramaromananamichel-tech" target="_blank" rel="noopener" aria-label="GitHub"><svg class="ico"><use href="#i-github"/></svg></a></li>
+            <li><a class="rg" href="https://www.researchgate.net/" target="_blank" rel="noopener" aria-label="ResearchGate">RG</a></li>
+            <li class="lieu"><svg class="ico"><use href="#i-pin"/></svg> Antananarivo, Madagascar</li>
+          </ul>
+        </div>
+        <div class="portrait">
+          <img src="assets/images/photo.png" alt="Photo professionnelle de Michel Ramaromanana" id="photo" >
+          <span class="photo-fallback" id="photo-fallback" hidden>MR</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. PROJETS -->
+    <section id="projects" class="bloc">
+      <div class="shell">
+        <header class="bloc-tete"><h2>Projets</h2><p class="mesure">Du contexte aux résultats : ce que chaque projet résout, comment je m'y suis pris et avec quels outils.</p></header>
+        <div class="reveal"><article class="projet">
+          <div class="projet-tete"><h3>Observatoire Climatique de Madagascar</h3><span class="pastille">Plateforme web · CMIP6</span></div>
+          <div class="projet-phare">
+            <div class="carte-blanche">
+              <div class="etapes">
+              <div class="etape"><span class="num">01</span><h4>Contexte</h4><p>Projet d'équipe de 7 étudiants de la mention Météorologie (ESPA), encadré par M. Rakotomavo Zo, au Concours de Projet 2026, sur le thème « Observer aujourd'hui, protéger demain ». Madagascar est exposé aux cyclones, aux fortes pluies et à la sécheresse (le « kere » du Grand Sud) ; l'observatoire complète les informations de la Direction Générale de la Météorologie.</p></div>
+              <div class="etape"><span class="num">02</span><h4>Méthodologie</h4><p>Données satellitaires sur cinq paramètres (précipitation, température, vent, insolation, humidité relative), trois produits (tendance, anomalie par rapport à la normale 1991-2020, distribution spatiale interpolée), plateforme web cartographique et module de projection climatique CMIP6 (2035-2099).</p></div>
+              <div class="etape"><span class="num">03</span><h4>Outils utilisés</h4><div><ul class="outils-liste"><li>Données satellitaires</li><li>Interpolation IDW</li><li>CMIP6</li><li>Leaflet</li></ul></div></div>
+              <div class="etape"><span class="num">04</span><h4>Résultats</h4><p>Plateforme pilote opérationnelle pour la région Analamanga (huit districts) et module de projection fonctionnel pour quatre paramètres, avec carte cliquable de Madagascar et localisation administrative automatique. Le projet prévoit un siège permanent à Vontovorona puis une extension aux 119 districts.</p></div>
+            </div>
+            </div>
+            <div class="galerie visuels">
+              <img src="assets/images/observatoire-carte.jpg" alt="Carte interactive des districts de la région Analamanga" loading="lazy">
+              <img src="assets/images/observatoire-bilan.jpg" alt="Bilan climatologique de température du district d'Ankazobe" loading="lazy">
+              <img src="assets/images/observatoire-projection.jpg" alt="Module de projection climatique CMIP6 sur Madagascar" loading="lazy">
+            </div>
+          </div>
+        </article></div>
+        <div class="reveal grille-projets">
+        <article class="projet">
+          <div class="projet-tete"><h3>Climatologie du Bongolava et projet GIERRA</h3><span class="pastille">Climat · Élevage</span></div>
+          <div class="carte-blanche">
+            <div class="etapes">
+              <div class="etape"><span class="num">01</span><h4>Contexte</h4><p>Étude climatologique de la région Bongolava (Tsiroanomandidy), dans le cadre d'un examen de Master, avec un focus sur la vulnérabilité de l'élevage bovin.</p></div>
+              <div class="etape"><span class="num">02</span><h4>Méthodologie</h4><p>Référence ERA5-Land, projections CMIP5 GFDL-CM3 (RCP8.5), downscaling par la méthode Delta, indices agroclimatiques et bilan hydrique.</p></div>
+              <div class="etape"><span class="num">03</span><h4>Outils utilisés</h4><div><ul class="outils-liste"><li>Python</li><li>ERA5-Land</li><li>CMIP5</li><li>SPI-12</li><li>ETP Hargreaves</li></ul></div></div>
+              <div class="etape"><span class="num">04</span><h4>Résultats</h4><p>Diagnostic du climat actuel et futur (CDD, Tx35, ETP, bilan hydrique, SPI-12) et conception du projet GIERRA-Bongolava (Gestion Intégrée de l'Eau et Résilience agRopastorale et Agricole).</p></div>
+            </div>
+          </div>
+        </article>
+        <article class="projet">
+          <div class="projet-tete"><h3>Business plan : bambous pour un charbon écologique</h3><span class="pastille">Environnement</span></div>
+          <div class="carte-blanche">
+            <div class="etapes">
+              <div class="etape"><span class="num">01</span><h4>Contexte</h4><p>Business plan réalisé avec Ranaivoarisoa Jean Romain pour la mention Météorologie de l'ESPA (professeur : M. Constant) : reboisement de 5 hectares de bambou à Ambotsararoa (Betafo, région Vakinankaratra) pour réduire la déforestation en proposant une alternative au charbon de bois.</p></div>
+              <div class="etape"><span class="num">02</span><h4>Méthodologie</h4><p>Analyse du marché, plan de production, ressources humaines, plan financier et gestion des risques, dont les risques climatiques (sécheresse, feux de brousse, érosion, ravageurs) et leurs mesures de prévention.</p></div>
+              <div class="etape"><span class="num">03</span><h4>Outils utilisés</h4><div><ul class="outils-liste"><li>Étude de marché</li><li>Plan financier</li><li>Gestion des risques</li></ul></div></div>
+              <div class="etape"><span class="num">04</span><h4>Résultats</h4><p>Projet prévisionnel de 5 tonnes de charbon par mois, 8 emplois permanents et 10 emplois saisonniers, pour un investissement initial estimé à 32,5 millions MGA et un retour sur investissement visé en 9 à 12 mois.</p></div>
+            </div>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. COMPÉTENCES -->
+    <section id="skills" class="bloc">
+      <div class="shell competences-intro">
+        <header class="bloc-tete"><h2>Compétences</h2><p class="mesure">Les méthodes et les outils que j'utilise, regroupés par domaine.</p><p class="astuce">Cliquez sur une compétence pour voir les projets qui l’utilisent.</p></header>
+        <div class="comp-zone"><div class="comp-onglets" role="group" aria-label="Type de compétences"><button type="button" class="chip actif" data-type="tous">Toutes</button><button type="button" class="chip" data-type="metier">Métiers</button><button type="button" class="chip" data-type="tech">Techniques</button></div><div id="comp-detail" aria-live="polite" hidden></div><div class="competences reveal"><div class="comp" data-type="metier"><h3>Climatologie</h3><ul><li>Prévision numérique du temps</li><li>Télédétection</li><li>Analyse synoptique</li><li>Réanalyses ERA5 / ERA5-Land</li><li>Projections CMIP5 / CMIP6</li><li>Downscaling (méthode Delta)</li><li>Tendances et anomalies</li></ul></div><div class="comp" data-type="metier"><h3>Agroclimat et risques</h3><ul><li>SPI</li><li>ETP (Hargreaves)</li><li>Bilan hydrique</li><li>CDD · Tx35</li><li>Début de saison</li><li>Analyse des risques climatiques</li></ul></div><div class="comp" data-type="tech"><h3>Données</h3><ul><li>Python</li><li>R</li><li>xarray · NetCDF</li><li>Traitement géospatial</li><li>Statistiques</li><li>Machine Learning</li><li>Data Science</li></ul></div><div class="comp" data-type="tech"><h3>Web et cartographie</h3><ul><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>FastAPI</li><li>Leaflet</li><li>SIG</li></ul></div></div>
+      </div></div>
+    </section>
+
+    <!-- 4. PARCOURS -->
+    <section id="journey" class="bloc">
+      <div class="shell">
+        <header class="bloc-tete"><h2>Parcours académique</h2><p class="mesure">Diplômes, certifications et formation en cours.</p></header>
+        <ol class="timeline reveal">
+          <li><span class="date">En cours</span><h4>Master 2 en Météorologie et Hydrologie</h4><p class="lieu-t">ESPA, Université d'Antananarivo</p><ul><li>Actuellement en semestre 10</li></ul></li>
+          <li><span class="date">2025</span><h4>Certificat Mpikabary</h4><p class="lieu-t">Antananarivo</p><ul><li>Art oratoire, rhétorique traditionnelle malagasy et prise de parole en public</li></ul></li>
+          <li><span class="date">2024</span><h4>Licence en Météorologie et Hydrologie</h4><p class="lieu-t">ESPA, Antananarivo · Mention Bien</p><ul><li>Mémoire : « Analyse agroclimatique de la culture de bambou dans le district d'Andramasina : vers une agriculture durable et résiliente »</li></ul></li>
+          <li><span class="date">2020</span><h4>Baccalauréat série C</h4><p class="lieu-t">Lycée Saint Michel Itaosy, Antananarivo</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 5. CONTACT -->
+    <section id="contact" class="bloc">
+      <div class="shell">
+        <header class="bloc-tete"><h2>Contact</h2></header>
+        <div class="reveal contact-grille">
+          <form id="form-contact" novalidate>
+            <div class="champ"><label for="nom">Nom</label><input id="nom" name="nom" type="text" autocomplete="name" placeholder="Votre nom"><small class="err" id="err-nom"></small></div>
+            <div class="champ"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" placeholder="vous@exemple.com"><small class="err" id="err-email"></small></div>
+            <div class="champ"><label for="sujet">Sujet</label><input id="sujet" name="sujet" type="text" placeholder="Ce que vous souhaitez aborder"><small class="err" id="err-sujet"></small></div>
+            <div class="champ"><label for="message">Message</label><textarea id="message" name="message" rows="5" placeholder="Votre message"></textarea><small class="err" id="err-message"></small></div>
+            <div class="envoi"><button class="btn-plein" type="submit">Envoyer le message</button><p id="form-statut" role="status"></p></div>
+          </form>
+          <aside>
+            <p class="slogan">Une question, une collaboration ou un stage ?</p>
+            <ul class="coordonnees">
+              <li><a href="mailto:ramaromananamichel@gmail.com"><span class="etiq">Email</span><span class="val">ramaromananamichel@gmail.com</span></a></li>
+              <li><a href="https://www.linkedin.com/in/michel-ramaromanana-23b288340" target="_blank" rel="noopener"><span class="etiq">LinkedIn</span><span class="val">linkedin.com/in/michel-ramaromanana-23b288340</span></a></li>
+              <li><a href="https://github.com/ramaromananamichel-tech" target="_blank" rel="noopener"><span class="etiq">GitHub</span><span class="val">github.com/ramaromananamichel-tech</span></a></li>
+              <li><a href="https://www.researchgate.net/" target="_blank" rel="noopener"><span class="etiq">ResearchGate</span><span class="val">researchgate.net/micielfns</span></a></li>
+              <li><div><span class="etiq">Localisation</span><span class="val">Antananarivo, Madagascar</span></div></li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <div class="shell pied-in">
+      <p>© 2026 Michel Ramaromanana · Master 2 Météorologie et Hydrologie, ESPA</p>
+      <a href="#top"></a>
+    </div>
+  </footer>
+
+  <dialog id="zoom"><button class="fermer" id="zoom-fermer" aria-label="Fermer">✕</button><img id="zoom-img" alt=""></dialog>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
